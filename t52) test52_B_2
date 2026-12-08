@@ -1,0 +1,25 @@
+[33m83b0d085d847440750ec919c4380c728ac7f6548[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Merge branch 'test52'
+[33m3c2d2da94abafe57f22c6d1c55be6995c68444b0[m[33m ([m[1;32mtest52[m[33m)[m test52_B_2
+[33mff0acb9b200edc9deac9a611a14343c91c6b4a70[m test52_B_1
+[33m5a5130db0a61c46bb04cefa0d4884dcd217045e9[m[33m ([m[1;32mtest51[m[33m)[m test51_A_2
+[33m11b003fda406fb929bc01ebd28d27e2b950fe05d[m test51_A_1
+[33m58efd685f4be3abf96a97b7e31dc29139fe63e2a[m Merge branch 'test21'
+[33m6ef58466d91770bcb1f003500549feeab1088dc3[m test2
+[33m9c16bbf1f279207bc21a4b6e838a0b690c93ad70[m[33m ([m[1;32mtest21[m[33m)[m test10
+[33ma4bfc4805286931eb156ee9e4beb1fe0bfba9713[m main
+[33m7d583fc21ae1f20e7866fad4ceb9f687955abe5a[m[33m ([m[1;32mtest20[m[33m)[m test20
+[33m0e8ba2da65cafbcd2b5a1c2169cb109f0af6ec5f[m EF
+[33m3a07c990f036874360f54503f961306e0af94e1b[m new
+[33m947f12a737091e3810ba07d5536e96c09e5c7cb6[m a, b Squashed commit of the following:
+[33maaf87611594887a5304d00836cb105496b5f1463[m Merge branch 'test11'
+[33m38c70d6312983877b2b451b905dac90705678ca3[m[33m ([m[1;32mtest11[m[33m)[m G
+[33m954f8b8e0d1d57b1bfe52d20289bf560d9e3aa8e[m[33m ([m[1;31morigin/test10[m[33m, [m[1;32mtest10[m[33m)[m F
+[33m87f7ce09fc514936b031a4e5719bab3b1845428a[m[33m ([m[1;32mtest[m[33m)[m d
+[33m03eb3fb32a7137958ebd781d928a4786de1150bb[m[33m ([m[1;31morigin/main[m[33m)[m ABC
+[33mf6117574ba3a81974c95d13458b0558fcf30c0e9[m fff
+[33mee5790de3744d05ac045fdddb7fcb5a61830d34d[m test
+[33mf33d20fd7bbb42503e8622844bfcbf4db368f2c1[m ignore
+[33mbc89c9ba7323dc3ba5efe93b36a6b803098cb553[m one more time
+[33m0ff1782d1e105c8162d1550f8cd68b104c8079e7[m new line
+[33mec8e1b659c0458952376c235bbd25da8eb8a2422[m new line
+[33m8c288f49feeb5a49771ab01e46c399f69518f62d[m init commit
