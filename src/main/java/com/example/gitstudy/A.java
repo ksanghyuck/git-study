@@ -2,8 +2,7 @@ package com.example.gitstudy;
 
 public class A {
 
-    public void test() {
+    public void test2() {
 
     }
-
 }
