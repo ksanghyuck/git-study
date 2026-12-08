@@ -9,6 +9,8 @@ public class GitStudyApplication {
         System.out.println("");
         System.out.println("new word");
         System.out.println("B");
+        System.out.println("C");
+        System.out.println("D");
         SpringApplication.run(GitStudyApplication.class, args);
     }
 
